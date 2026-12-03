@@ -1,5 +1,5 @@
 import React, { useState, useEffect, Suspense, lazy } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import { ThemeProvider } from './context/ThemeContext';
 import { FavoritesProvider } from './context/FavoritesContext';
 import { Navbar } from './components/layout/Navbar';
@@ -90,7 +90,7 @@ function App() {
                   <span className="text-8xl font-black text-slate-700">404</span>
                   <h2 className="text-2xl font-bold text-cyan-400">Page non trouvée</h2>
                   <p className="text-slate-400">Ce module n'existe pas ou a été déplacé.</p>
-                  <a href="/" className="mt-4 px-6 py-3 bg-cyan-600 hover:bg-cyan-500 text-white rounded-lg font-semibold transition">Retour à l'accueil</a>
+                  <Link to="/" className="mt-4 px-6 py-3 bg-cyan-600 hover:bg-cyan-500 text-white rounded-lg font-semibold transition">Retour à l'accueil</Link>
                 </div>
               } />
             </Routes>
