@@ -20,11 +20,15 @@ import {
 import { CASE_STUDIES } from '../data/caseStudies';
 import { useTheme } from '../context/ThemeContext';
 
+const BASE_URL = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
 const CASE_HTML_PATHS: Record<string, string> = {
-  'case-motor-55kw': '/etudes/cas1.html',
-  'case-oee-line': '/etudes/cas2.html',
-  'case-energy-iso50001': '/etudes/cas3.html',
-  'case-turbofan-phm': '/etudes/cas4.html',
+  'case-motor-55kw': `${BASE_URL}etudes/cas1.html`,
+  'case-oee-line': `${BASE_URL}etudes/cas2.html`,
+  'case-energy-iso50001': `${BASE_URL}etudes/cas3.html`,
+  'case-turbofan-phm': `${BASE_URL}etudes/cas4.html`,
 };
 
 const CATEGORY_COLORS: Record<string, string> = {
